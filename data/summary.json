@@ -1,25 +1,25 @@
 {
-  "built": "2026年11月30日",
+  "built": "2026年12月1日",
   "sources": {
-    "positivedb": "2026年11月23日",
-    "shokuba": "2026年11月23日"
+    "positivedb": "2026年12月1日",
+    "shokuba": "2026年12月1日"
   },
   "base": "/tsushinbo/",
-  "pages": 34892,
-  "companies": 33794,
-  "rankable": 28221,
+  "pages": 35176,
+  "companies": 34076,
+  "rankable": 28448,
   "sourceRows": {
-    "positivedbRows": 64425,
-    "shokubaRows": 155410,
-    "merged": 65989
+    "positivedbRows": 64621,
+    "shokubaRows": 156681,
+    "merged": 66199
   },
   "metrics": {
-    "zangyo": 17167,
-    "yukyu": 13645,
-    "ikukyu": 17614,
-    "kinzoku": 17780,
-    "kanri": 32827,
-    "chingin": 27655,
-    "rishoku": 498
+    "zangyo": 17235,
+    "yukyu": 13712,
+    "ikukyu": 17713,
+    "kinzoku": 17824,
+    "kanri": 33236,
+    "chingin": 27962,
+    "rishoku": 501
   }
 }
